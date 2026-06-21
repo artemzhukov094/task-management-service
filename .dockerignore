@@ -1,0 +1,7 @@
+.git
+.cache
+.gocache
+.env
+coverage.out
+*.exe
+README.md
